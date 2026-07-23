@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/j2ee"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee
+    http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd"
+    version="2.4">
+
+    <display-name>Parc Info</display-name>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>OrdinateurServlet</servlet-name>
+        <servlet-class>servlet.OrdinateurServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>OrdinateurServlet</servlet-name>
+        <url-pattern>/ordinateur</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ShowFromOrdiServlet</servlet-name>
+        <servlet-class>servlet.ShowFromOrdiServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ShowFromOrdiServlet</servlet-name>
+        <url-pattern>/showFormOrdi</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>VoirEtatServlet</servlet-name>
+        <servlet-class>servlet.VoirEtatServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>VoirEtatServlet</servlet-name>
+        <url-pattern>/voirEtat</url-pattern>
+    </servlet-mapping>
+
+</web-app>
